@@ -2,7 +2,7 @@
 // Google Maps key that you have restricted to your own website address.
 window.RESQ_CONFIG = {
   // Where the Java backend runs. Default: same computer as this page, port 8080.
-  API_BASE: `http://${location.hostname || 'localhost'}:8080/api`,
+  API_BASE: 'https://annually-rounds-porter-priced.trycloudflare.com/api',
   // true = no backend needed, everything runs in the browser. Or open with ?demo=1
   DEMO_MODE: new URLSearchParams(location.search).has('demo'),
   // Leave empty to use free OpenStreetMap. Paste a key to use Google Maps.
